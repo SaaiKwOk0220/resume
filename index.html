@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>田雅旗 - 财务管理专业人士 | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans SC', sans-serif; background-color: #f8fafc; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.15); }
+        
+        /* 头像上传遮罩 */
+        .avatar-wrapper:hover .upload-overlay { opacity: 1; }
+        .upload-overlay { transition: opacity 0.2s ease; background: rgba(0,0,0,0.6); }
+    </style>
+</head>
+<body class="text-slate-600 antialiased">
+
+    <!-- 顶部 Hero 区域 -->
+    <div class="relative w-full h-80 gradient-bg overflow-hidden">
+        <!-- 背景装饰图案 -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500 opacity-10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-indigo-500 opacity-10 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2"></div>
+    </div>
+
+    <!-- 主容器 -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-60 relative z-10 pb-20">
+        
+        <!-- 个人信息主卡片 -->
+        <div class="bg-white rounded-xl shadow-xl overflow-hidden mb-8 flex flex-col md:flex-row">
+            <!-- 左侧：头像与联系方式 -->
+            <div class="md:w-1/4 bg-slate-50 p-8 flex flex-col items-center border-r border-slate-100">
+                
+                <!-- 头像区域 (点击更换) -->
+                <div class="relative w-44 h-44 mb-5 avatar-wrapper cursor-pointer group" onclick="document.getElementById('photoInput').click()" title="点击更换照片">
+                    <img id="profileImage" src="./photo.jpg" alt="田雅旗" class="w-full h-full rounded-full object-cover border-[6px] border-white shadow-lg">
+                    <div class="upload-overlay absolute inset-0 rounded-full flex flex-col items-center justify-center opacity-0 text-white border-[6px] border-transparent">
+                        <i class="fas fa-camera text-3xl mb-1"></i>
+                        <span class="text-xs font-medium">更换照片</span>
+                    </div>
+                    <input type="file" id="photoInput" accept="image/*" class="hidden" onchange="loadPhoto(event)">
+                </div>
+
+                <h2 class="text-xl font-bold text-slate-800 mb-1">田雅旗</h2>
+                <p class="text-blue-600 font-medium text-sm mb-6">MBA在读 | 前核算主管</p>
+
+                <div class="w-full space-y-3 text-sm">
+                    <div class="flex items-center text-slate-600">
+                        <div class="w-8 flex justify-center"><i class="fas fa-phone-alt text-slate-400"></i></div>
+                        <span>13611032061</span>
+                    </div>
+                    <div class="flex items-center text-slate-600">
+                        <div class="w-8 flex justify-center"><i class="fas fa-envelope text-slate-400"></i></div>
+                        <span class="text-xs">tyq09022000@qq.com</span>
+                    </div>
+                    <div class="flex items-center text-slate-600">
+                        <div class="w-8 flex justify-center"><i class="fas fa-map-marker-alt text-slate-400"></i></div>
+                        <span>四川 · 成都</span>
+                    </div>
+                </div>
+                
+                <!-- 按钮区域已移除 -->
+
+            </div>
+
+            <!-- 右侧：简介与亮点 -->
+            <div class="md:w-3/4 p-8 md:p-10 flex flex-col justify-center">
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold border border-blue-100">连续2年高绩效员工</span>
+                    <span class="bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full text-xs font-semibold border border-indigo-100">上市公司核算主管</span>
+                    <span class="bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full text-xs font-semibold border border-emerald-100">内控与税务专家</span>
+                </div>
+                
+                <h1 class="text-3xl font-bold text-slate-800 mb-4">追求卓越的财务管理专业人士</h1>
+                <p class="text-slate-600 leading-relaxed text-lg mb-6 text-justify">
+                    西南财经大学全日制 MBA 在读。拥有在华夏幸福（上市公司）超过两年的核算主管经验，擅长处理复杂的财务核算、报表披露及集团资金管理。
+                    <br><br>
+                    我不仅是一名记录者，更是一名<strong>价值守护者</strong>——在职期间累计审核单据 800+ 笔，管理 200+ 银行账户，以严谨的逻辑和高度的责任心确保财务数据零差错。
+                </p>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 border-t pt-6">
+                    <div class="text-center sm:text-left">
+                        <div class="text-2xl font-bold text-slate-800">2<span class="text-sm text-slate-400 align-top">+</span></div>
+                        <div class="text-xs text-slate-500 uppercase tracking-wide">年管理经验</div>
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <div class="text-2xl font-bold text-slate-800">200<span class="text-sm text-slate-400 align-top">+</span></div>
+                        <div class="text-xs text-slate-500 uppercase tracking-wide">管理账户数</div>
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <div class="text-2xl font-bold text-slate-800">600<span class="text-sm text-slate-400 align-top">+</span></div>
+                        <div class="text-xs text-slate-500 uppercase tracking-wide">梳理子公司</div>
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <div class="text-2xl font-bold text-slate-800">TOP</div>
+                        <div class="text-xs text-slate-500 uppercase tracking-wide">年度高绩效</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 双栏布局：经历与教育 -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- 主栏：工作经历 (占 2/3) -->
+            <div class="lg:col-span-2 space-y-6">
+                <section class="bg-white rounded-xl shadow-sm p-8 card-hover">
+                    <h3 class="text-xl font-bold text-slate-800 mb-8 flex items-center border-b pb-4">
+                        <span class="w-10 h-10 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center mr-3 text-lg">
+                            <i class="fas fa-briefcase"></i>
+                        </span>
+                        职业经历
+                    </h3>
+
+                    <!-- 经历 1 -->
+                    <div class="relative pl-8 border-l-2 border-slate-200 pb-10 last:pb-0">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow-sm"></div>
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                            <h4 class="text-lg font-bold text-slate-800">华夏幸福基业股份有限公司</h4>
+                            <span class="text-xs font-bold bg-slate-100 text-slate-600 px-2 py-1 rounded">2022.07 - 2024.11</span>
+                        </div>
+                        <div class="text-blue-600 font-medium mb-4">核算主管 | 总部财务会计部</div>
+                        
+                        <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2.5 flex-shrink-0"></i>
+                                <span><strong>报表披露主导：</strong>编制总部季/半年/年报，对接审计，确保披露零差错。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2.5 flex-shrink-0"></i>
+                                <span><strong>全盘账务处理：</strong>负责指定账套的日常核算与结账，优化核算流程。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2.5 flex-shrink-0"></i>
+                                <span><strong>内控合规稽核：</strong>审核单据 <strong class="text-slate-800">800+笔</strong>，把控支付风险，确保流程合规。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2.5 flex-shrink-0"></i>
+                                <span><strong>资金账户运营：</strong>统筹管理 <strong class="text-slate-800">200+账户</strong>，建立监控机制，保障资金流转。</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 经历 2 -->
+                    <div class="relative pl-8 border-l-2 border-slate-200 pb-10 last:pb-0">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm"></div>
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                            <h4 class="text-lg font-bold text-slate-700">中国农业银行 (汉中分行)</h4>
+                            <span class="text-xs text-slate-500">2025.06 - 2025.08</span>
+                        </div>
+                        <div class="text-slate-500 font-medium mb-2 text-sm">大堂经理助理 (实习)</div>
+                        <p class="text-sm text-slate-600">协助超柜业务办理及客户分流，提升网点服务效率。</p>
+                    </div>
+
+                    <!-- 经历 3 -->
+                    <div class="relative pl-8 border-l-2 border-slate-200">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm"></div>
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                            <h4 class="text-lg font-bold text-slate-700">立信会计师事务所</h4>
+                            <span class="text-xs text-slate-500">2022.01 - 2022.04</span>
+                        </div>
+                        <div class="text-slate-500 font-medium mb-2 text-sm">审计助理 (实习)</div>
+                        <p class="text-sm text-slate-600">参与年度审计，负责底稿编写、凭证抽查及资产盘点。</p>
+                    </div>
+                </section>
+
+                <!-- 校园与领导力 -->
+                <section class="bg-white rounded-xl shadow-sm p-8 card-hover">
+                    <h3 class="text-xl font-bold text-slate-800 mb-6 flex items-center border-b pb-4">
+                        <span class="w-10 h-10 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center mr-3 text-lg">
+                            <i class="fas fa-users"></i>
+                        </span>
+                        校园领导力
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-slate-50 p-4 rounded-lg">
+                            <h5 class="font-bold text-slate-800 mb-1">MBA 联合会外联部</h5>
+                            <p class="text-xs text-slate-500 mb-2">2025 - 至今</p>
+                            <p class="text-sm text-slate-600">负责外部资源拓展与赞助拉取，对接企业参访机会。</p>
+                        </div>
+                        <div class="bg-slate-50 p-4 rounded-lg">
+                            <h5 class="font-bold text-slate-800 mb-1">《商苑》执行主编</h5>
+                            <p class="text-xs text-slate-500 mb-2">本科期间</p>
+                            <p class="text-sm text-slate-600">统筹院刊全流程制作，展现组织协调与文字把控力。</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 侧边栏：教育与技能 (占 1/3) -->
+            <div class="space-y-6">
+                
+                <!-- 教育背景 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 card-hover">
+                    <h3 class="text-lg font-bold text-slate-800 mb-5 border-b pb-2">教育背景</h3>
+                    
+                    <div class="mb-6">
+                        <div class="text-sm text-blue-600 font-bold uppercase tracking-wider mb-1">Master Degree</div>
+                        <h4 class="text-lg font-bold text-slate-800">西南财经大学</h4>
+                        <div class="text-sm text-slate-600 mb-1">工商管理硕士 (MBA)</div>
+                        <div class="text-xs text-slate-400">2025.9 - 至今</div>
+                    </div>
+
+                    <div>
+                        <div class="text-sm text-slate-500 font-bold uppercase tracking-wider mb-1">Bachelor Degree</div>
+                        <h4 class="text-lg font-bold text-slate-800">西北政法大学</h4>
+                        <div class="text-sm text-slate-600 mb-1">财务管理</div>
+                        <div class="text-xs text-slate-400">2018.9 - 2022.7</div>
+                    </div>
+                </div>
+
+                <!-- 技能标签 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 card-hover">
+                    <h3 class="text-lg font-bold text-slate-800 mb-5 border-b pb-2">专业技能</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-xs font-medium">财务报表编制</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-xs font-medium">税务筹划</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-xs font-medium">内部审计</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-xs font-medium">资金管理</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-xs font-medium">Office办公软件</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-xs font-medium">财务系统操作</span>
+                    </div>
+                </div>
+
+                <!-- 荣誉奖项 -->
+                <div class="bg-gradient-to-br from-indigo-600 to-blue-700 rounded-xl shadow-lg p-6 text-white card-hover">
+                    <h3 class="text-lg font-bold mb-4 border-b border-white/20 pb-2"><i class="fas fa-trophy mr-2 text-yellow-300"></i>荣誉奖项</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center">
+                            <span class="w-1.5 h-1.5 bg-yellow-300 rounded-full mr-2"></span>
+                            <span>2023/24 年度高绩效员工 (2次)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1.5 h-1.5 bg-white/60 rounded-full mr-2"></span>
+                            <span>大学二等奖学金</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1.5 h-1.5 bg-white/60 rounded-full mr-2"></span>
+                            <span>互联网+大赛 优秀奖</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-4 border-t border-white/20">
+                        <div class="text-xs opacity-70 mb-1">资格证书</div>
+                        <div class="font-medium">证券从业资格证 / CET-6</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-white border-t border-slate-200 mt-12 py-8 text-center">
+        <p class="text-slate-500 text-sm">&copy; 2025 田雅旗 Resume. All Rights Reserved.</p>
+    </footer>
+
+    <!-- 脚本：处理图片上传 -->
+    <script>
+        window.onload = function() {
+            const savedPhoto = localStorage.getItem('optimizedProfilePhoto');
+            if (savedPhoto) {
+                document.getElementById('profileImage').src = savedPhoto;
+            }
+        };
+
+        function loadPhoto(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const result = e.target.result;
+                    document.getElementById('profileImage').src = result;
+                    try {
+                        localStorage.setItem('optimizedProfilePhoto', result);
+                    } catch (error) {
+                        console.log("Image too large to save locally.");
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+</body>
+</html>
